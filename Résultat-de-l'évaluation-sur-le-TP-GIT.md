@@ -21,7 +21,7 @@ Pour rappel la création d'une branche doit contenir :
     - Un label : A faire, En cours, Fini (sur la droite)
 
 ### Partie Code **7**/10
-- Respect de la sémantique HTML CSS **4**/6
+- Respect de la sémantique HTML CSS **3.5**/6
 - Respect de la charte graphique **1**/1
 - Intégration des typographies, images... **0.5**/1
 - Indentation, commentaires, architecture (dossiers bien rangés, fichiers ...) **1.5**/2
@@ -33,6 +33,6 @@ Pour rappel la création d'une branche doit contenir :
 
 ### Total des points
 - Github : **5.5**/10
-- Partie Code : **7**/10
+- Partie Code : **6.5**/10
 
-Total : **12.5**
+Total : **12**
