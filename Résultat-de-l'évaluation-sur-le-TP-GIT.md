@@ -1,14 +1,14 @@
 ## ✅ Résultat de l'évaluation
 
-### Partie GIT / Github **5.5**/10
+### Partie GIT / Github **4.1**/10
 - Création de 7 branches : 
-    * Le menu **0.5**/1
-    * Le bloc header **0.5**/1 
-    * Le bloc "Méthodologie de travail" **0.5**/1
-    * Le bloc des "compétences" **0.5**/1
-    * Le bloc "Présentation de la classe & Travail d'équipe !" **0.5**/1
-    * Le bloc contact **0.5**/1
-    * Le bloc footer **0.5**/1
+    * Le menu **0.3**/1
+    * Le bloc header **0.3**/1 
+    * Le bloc "Méthodologie de travail" **0.3**/1
+    * Le bloc des "compétences" **0.3**/1
+    * Le bloc "Présentation de la classe & Travail d'équipe !" **0.3**/1
+    * Le bloc contact **0.3**/1
+    * Le bloc footer **0.3**/1
 - Création d'un ReadMe complet **1**/1
 - Réussir à merger les branches dans la branche main **1**/2
 
@@ -32,7 +32,7 @@ Pour rappel la création d'une branche doit contenir :
     * Autres démarches (exemple : merge request, ...) sera récompensés
 
 ### Total des points
-- Github : **5.5**/10
+- Github : **4.1**/10
 - Partie Code : **6.5**/10
 
-Total : **12**
+Total : **10.6**
